@@ -14,7 +14,7 @@
 # OS / editor noise
 .DS_Store
 *.swp
-
+*linux_key
 
 # Terraform state files
 *.tfstate
@@ -33,3 +33,6 @@ deploymentKey
 # Environment files
 env
 *.env
+
+linux_key
+
